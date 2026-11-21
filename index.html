@@ -9,7 +9,10 @@
 <script>
   // Adresse nue (amiis.org) : page d'accueil de l'association. Tout lien avec des paramètres
   // (signature, portail, connexion, tarifs…) ouvre l'appli comme avant.
-  if (!location.search || /^\?moi=[01]$/.test(location.search)) {
+  // Paramètres de suivi ajoutés par les réseaux sociaux et les publicités (Facebook, Instagram,
+  // Google, newsletters) : ce n'est pas un lien vers l'appli, c'est la page d'accueil.
+  var sansSuivi = location.search.replace(/^\?/, '').split('&').filter(function(p) { return p && !/^(fbclid|gclid|gbraid|wbraid|igshid|igsh|msclkid|ttclid|twclid|li_fat_id|mc_cid|mc_eid|_ga|ref|src|source)=|^utm_[a-z_]+=/i.test(p); }).join('&');
+  if (!sansSuivi || /^moi=[01]$/.test(sansSuivi)) {
     try { var m = (location.search.match(/moi=([01])/) || [])[1]; if (m === '1') localStorage.setItem('amiis_moi', '1'); else if (m === '0') localStorage.removeItem('amiis_moi'); } catch (e) {}
     var standalone = false; try { standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone; } catch (e) {}
     if (!standalone) location.replace('accueil/' + location.hash);
