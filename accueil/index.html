@@ -538,6 +538,9 @@ body.volet-ouvert { overflow: hidden; }
   .contact-merci { text-align: center; padding: 20px 6px 8px; } .contact-merci b { display: block; font-size: 22px; margin: 10px 0 6px; } .contact-merci p { color: var(--doux); margin: 0 0 16px; }
   .contact-merci .rond { width: 64px; height: 64px; margin: 0 auto; border-radius: 50%; background: rgba(123,201,154,.15); color: #7BC99A; display: flex; align-items: center; justify-content: center; font-size: 30px; }
   @media (max-width: 560px) { .contact-boite form { grid-template-columns: 1fr; } .contact-boite { padding: 22px 16px 18px; border-radius: 18px; } }
+
+  .essai-pastille { margin-top: 18px; text-decoration: none; }
+  .essai-fin { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 34px; text-align: center; scroll-margin-top: 140px; } .essai-fin p { margin: 0; color: var(--doux); font-size: 17px; } .essai-fin b { color: var(--encre); }
 </style>
 </head>
 <body>
@@ -581,9 +584,11 @@ body.volet-ouvert { overflow: hidden; }
   <p class="intro">Un outil mutualisé pour la paie, l'administration et le suivi des dates, pour que les artistes, les compagnies et les lieux se consacrent au spectacle.</p>
   <div class="boutons">
     <a class="btn orange" href="../?connexion=equipe"><i class="ico" data-ic="cle"></i>Se connecter</a>
+    <a class="btn clair" href="#essai"><i class="ico" data-ic="etincelles"></i>Essai gratuit</a>
     <a class="btn clair" href="#demo"><i class="ico" data-ic="curseur"></i>Essayer la démo</a>
     <a class="btn clair" href="../video/" onclick="return videoOuvrir()"><i class="ico" data-ic="lecture"></i>La vidéo · 2 min</a>
   </div>
+  <a class="pastille essai-pastille" href="#essai"><b>Nouveau</b> Votre propre espace, gratuit et sans engagement</a>
 </div></div>
 
 <section class="gris" id="asso"><div class="lim">
@@ -633,12 +638,13 @@ body.volet-ouvert { overflow: hidden; }
   <div class="demo-grille">
     <a class="demo-carte" data-r="DEMODIFF"><span class="pic"><i class="ico" data-ic="megaphone"></i></span><b>Diffusion</b><span>Trouver les lieux, mener les campagnes, suivre les relances et vendre les dates.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
     <a class="demo-carte" data-r="DEMOCIE"><span class="pic"><i class="ico" data-ic="groupe"></i></span><b>Compagnie</b><span>Ses dates, ses projets, ses comptes et ses documents, toujours à jour, au même endroit.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
-    <a class="demo-carte" data-r="INTERFACE"><span class="pic"><i class="ico" data-ic="mallette"></i></span><b>Administration et paie</b><span>Contrats, DPAE, fiches de paie, déclarations et bilans, sans ressaisie.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
+    <a class="demo-carte" data-r="ADMEXT"><span class="pic"><i class="ico" data-ic="mallette"></i></span><b>Administrateur</b><span>Gérer sa ou ses compagnies : paie, contrats de cession, factures, DPAE, notes de frais et comptabilité.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
     <a class="demo-carte" data-r="DEMOREGIE"><span class="pic"><i class="ico" data-ic="reglages"></i></span><b>Régie</b><span>Planning heure par heure, fiche technique, transport, feuille de route et convocations.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
     <a class="demo-carte" data-r="LIEU"><span class="pic"><i class="ico" data-ic="lieu"></i></span><b>Lieu d'accueil</b><span>Ce que voit le théâtre par un simple lien : le planning, la technique, ses infos à compléter.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
     <a class="demo-carte" data-r="EQUIPE"><span class="pic"><i class="ico" data-ic="micro"></i></span><b>Équipe artistique</b><span>Le planning d'une comédienne : ses horaires, l'adresse, l'hébergement et le transport.</span><em>Entrer <i class="ico" data-ic="fleche"></i></em></a>
   </div>
   <p class="demo-note">Dans chaque espace, le bouton « Démo » en haut permet de passer à un autre rôle.</p>
+  <div class="essai-fin" id="essai"><p>Envie d'essayer avec votre propre compagnie ? <b>Gratuit et sans engagement.</b></p><a class="btn orange" href="../?essai=site"><i class="ico" data-ic="etincelles"></i>Demander mon essai</a></div>
 </div></section>
 
 <section id="tarifs"><div id="tarifs-page"><div class="wrap">
