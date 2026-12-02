@@ -389,6 +389,7 @@
 #tarifs-page .mod:last-child { border-bottom: 0; }
 #tarifs-page .mod p { color: var(--muted); font-size: .9rem; }
 #tarifs-page .mod .tm { font-family: var(--f-display); font-weight: 900; font-size: 1.15rem; white-space: nowrap; text-align: right; }
+#tarifs-page .mod.sep { background: rgba(247,148,29,.08); padding: 10px 20px; } #tarifs-page .mod.sep h3 { color: var(--orange); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 #tarifs-page .mod .a { color: var(--muted); font-size: .85rem; white-space: nowrap; text-align: right; min-width: 70px; }
 #tarifs-page .mod.pack { background: var(--violet-soft); }
 #tarifs-page .mod.pack h3 { color: var(--violet); }
@@ -706,18 +707,20 @@ body.volet-ouvert { overflow: hidden; }
   <p class="devis-lien"><a class="btn clair" href="#contact" onclick="return contactOuvrir('Demande de devis')"><i class="ico" data-ic="mail"></i>Demander un devis</a></p>
 </div>
 <div class="volet" id="volet-modules" hidden role="dialog" aria-modal="true" aria-labelledby="vm-t"><div class="volet-in wrap">
-  <div class="volet-tete"><h2 id="vm-t">Des modules à la carte</h2><button type="button" class="volet-x" onclick="voletFermer()" aria-label="Fermer">✕</button></div>
+  <div class="volet-tete"><h2 id="vm-t">Des modules et des options à la carte</h2><button type="button" class="volet-x" onclick="voletFermer()" aria-label="Fermer">✕</button></div>
 <p class="lead">Prenez seulement ce qui vous sert. En Accompagnement, les outils utilisés par l'équipe pour vous sont déjà inclus.</p>
   <div class="modules">
-    <div class="mod"><div><h3>Comptabilité</h3><p>Saisie, suivi, bilans, export comptable ; pièces comptables envoyées en photo depuis le téléphone ; relevés bancaires et rapprochement</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">84 € / an</span></div>
-    <div class="mod"><div><h3>Notes de frais</h3><p>Saisie, justificatifs, rappels par SMS</p></div><span class="tm tnum">4 € / mois</span><span class="a tnum">48 € / an</span></div>
-    <div class="mod"><div><h3>Espace artiste</h3><p>Un espace pour les artistes que vous produisez : leurs dates, leurs contrats et documents, partagés avec eux</p></div><span class="tm tnum">4 € / mois</span><span class="a tnum">48 € / an</span></div>
-    <div class="mod"><div><h3>Centre administratif</h3><p>La gestion autonome de votre association : vos documents légaux au même endroit (statuts, licence, attestations, assurances, avec alertes avant expiration), la préparation de vos assemblées générales et réunions de bureau (convocations, PV, bilan d'activité)</p></div><span class="tm tnum">4 € / mois</span><span class="a tnum">48 € / an</span></div>
-    <div class="mod"><div><h3>Diffusion</h3><p>Lieux, campagnes, agenda partagé</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">84 € / an</span></div>
+    <div class="mod sep"><div><h3>Les modules</h3></div><span class="tm"></span><span class="a"></span></div>
+    <div class="mod"><div><h3>Administrateur</h3><p>L'espace de travail de l'administrateur ou de l'administratrice de production : DPAE et contrats, signatures, suivi des paies, comptabilité, factures et budgets de ses compagnies</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">84 € / an</span></div>
+    <div class="mod"><div><h3>Diffusion</h3><p>Lieux, campagnes, agenda partagé, devis</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">84 € / an</span></div>
     <div class="mod"><div><h3>Régie</h3><p>Planning, technique, feuilles de route</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">84 € / an</span></div>
-    <div class="mod"><div><h3>Administration</h3><p>L'espace de travail de l'administrateur ou de l'administratrice de production : contrats et DPAE, signatures, suivi des paies, déclarations et budgets de ses compagnies</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">84 € / an</span></div>
-    <div class="mod pack"><div><h3>Pack tout compris</h3><p>Les 7 modules, adhésion comprise, et les prochains sans supplément</p></div><span class="tm tnum">24 € / mois</span><span class="a tnum">288 € / an</span></div>
-    <div class="mod solo"><div><h3>Vous travaillez seul ?</h3><p>Régisseur, chargé de diffusion ou administrateur indépendant, sans paie à gérer : le module Régie, Diffusion ou Administration seul, adhésion comprise. Le prix est par compagnie suivie : chaque compagnie en plus ajoute 7 € par mois</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">par compagnie</span></div>
+    <div class="mod"><div><h3>Espace artiste</h3><p>Un espace pour les artistes que vous produisez : leurs dates, leurs contrats et documents, partagés avec eux</p></div><span class="tm tnum">4 € / mois</span><span class="a tnum">48 € / an</span></div>
+    <div class="mod"><div><h3>Espace compagnie</h3><p>Pour la compagnie qui confie son administration : elle transmet embauches, justificatifs et documents à son administrateur, et suit ses dates, ses comptes et ses paies</p></div><span class="tm tnum">Inclus</span><span class="a tnum">offert</span></div>
+    <div class="mod sep"><div><h3>Les options</h3><p>À ajouter à l'espace Administrateur ou Compagnie</p></div><span class="tm"></span><span class="a"></span></div>
+    <div class="mod"><div><h3>Notes de frais</h3><p>Saisie depuis le téléphone, justificatifs en photo, signature, rappels par SMS</p></div><span class="tm tnum">4 € / mois</span><span class="a tnum">48 € / an</span></div>
+    <div class="mod"><div><h3>Centre administratif</h3><p>Vos documents légaux au même endroit (statuts, licence, attestations, assurances, avec alertes avant expiration), la préparation des assemblées générales et réunions de bureau (convocations, PV, bilan d'activité)</p></div><span class="tm tnum">4 € / mois</span><span class="a tnum">48 € / an</span></div>
+    <div class="mod pack"><div><h3>Pack tout compris</h3><p>Les 5 modules et les 2 options, adhésion comprise, et les prochains sans supplément</p></div><span class="tm tnum">24 € / mois</span><span class="a tnum">288 € / an</span></div>
+    <div class="mod solo"><div><h3>Vous travaillez seul ?</h3><p>Régisseur, chargé de diffusion ou administrateur indépendant, sans paie à gérer : le module Régie, Diffusion ou Administrateur seul, adhésion comprise. Le prix est par compagnie suivie : chaque compagnie en plus ajoute 7 € par mois</p></div><span class="tm tnum">7 € / mois</span><span class="a tnum">par compagnie</span></div>
     <div class="mod avenir"><div><h3>Et d'autres à venir</h3><p>L'offre s'enrichit avec les besoins des membres.</p></div><span class="tm">＋</span><span class="a"></span></div>
   </div>
   <div class="volet-pied"><button type="button" class="gros tplein tpetit" onclick="voletOuvrir('volet-simu')">🧮 Calculer votre tarif →</button></div>
@@ -743,7 +746,7 @@ body.volet-ouvert { overflow: hidden; }
         <div class="curseur"><input type="range" id="brut" min="0" max="60000" step="1000" value="8000"><output id="brut-v" for="brut">8 000 €</output></div>
         <p class="note">Les 10 000 premiers euros de salaires bruts de l'année sont compris dans le prix de la fiche. Au-delà, 5 € par tranche de 1 000 €.</p>
       </div>
-      <div class="champ"><span class="lib">Modules</span>
+      <div class="champ"><span class="lib">Modules et options <small style="font-weight:400;opacity:.7">· Espace compagnie inclus</small></span>
         <div class="cases" id="cases"></div>
       </div>
     </form>
@@ -919,13 +922,12 @@ function voletOuvrir(id) { document.querySelectorAll('.volet').forEach(v => { v.
 function voletFermer() { document.querySelectorAll('.volet').forEach(v => { v.hidden = true; }); document.body.classList.remove('volet-ouvert'); }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') voletFermer(); });
 const MODULES = [
-  { id: 'compta', nom: 'Comptabilité', an: 84, inclusAcc: true },
-  { id: 'frais', nom: 'Notes de frais', an: 48, inclusAcc: true },
-  { id: 'artistes', nom: 'Espace artiste', an: 48 },
-  { id: 'centre', nom: 'Centre administratif', an: 48, inclusAcc: true },
+  { id: 'admin', nom: 'Administrateur', an: 84, solo: true, inclusAcc: true },
   { id: 'diffusion', nom: 'Diffusion', an: 84, solo: true },
   { id: 'regie', nom: 'Régie', an: 84, solo: true },
-  { id: 'admin', nom: 'Administration', an: 84, solo: true, inclusAcc: true },
+  { id: 'artistes', nom: 'Espace artiste', an: 48 },
+  { id: 'frais', nom: 'Notes de frais (option)', an: 48, inclusAcc: true },
+  { id: 'centre', nom: 'Centre administratif (option)', an: 48, inclusAcc: true },
   { id: 'pack', nom: 'Pack tout compris', an: 288 }
 ];
 const ADHESION = 20, FICHE = 12, LICENCE = 374.50, HEURES_ACC = 9;
@@ -945,7 +947,7 @@ function calcul() {
     const pris = MODULES.filter(m => m.solo && $('#m-' + m.id).checked);
     const t = pris.length * 84 * cies;
     $('#total').textContent = euros(t) + ' par an';
-    $('#mois').textContent = pris.length ? 'soit ' + euros(t / 12) + ' par mois' : 'Cochez Régie, Diffusion ou Administration';
+    $('#mois').textContent = pris.length ? 'soit ' + euros(t / 12) + ' par mois' : 'Cochez Régie, Diffusion ou Administrateur';
     $('#lignes').innerHTML = pris.map(m => '<div><span>' + m.nom + (cies > 1 ? ' × ' + cies + ' compagnies' : ', 1 compagnie') + ' (adhésion comprise)</span><span>' + euros(84 * cies) + '</span></div>').join('');
     $('#plus').textContent = 'Pour une personne qui travaille seule, sans paie à gérer : 7 € par mois et par compagnie suivie.';
     return;
